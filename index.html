@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skin Harmony | Cuidado de la Piel</title>
+    <style>
+        /* Estilos Globales - Paleta Pastel & Aesthetic */
+        :root {
+            --verde-pastel: #E8F0EC;
+            --celeste-pastel: #E3EDF7;
+            --beige-suave: #FDFBF7;
+            --texto-oscuro: #4A554A;
+            --acento-verde: #8FBC8F;
+            --blanco: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--beige-suave);
+            color: var(--texto-oscuro);
+            line-height: 1.6;
+        }
+
+        /* Hero Section / Header */
+        header {
+            background: linear-gradient(135deg, var(--verde-pastel), var(--celeste-pastel));
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 2px solid rgba(0,0,0,0.03);
+        }
+
+        .logo {
+            font-size: 3rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            color: #556B2F;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .slogan {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #708090;
+            letter-spacing: 1px;
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Secciones */
+        section {
+            margin-bottom: 60px;
+            background: var(--blanco);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+        }
+
+        h2 {
+            font-size: 2rem;
+            color: #556B2F;
+            margin-bottom: 20px;
+            font-weight: 400;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--acento-verde);
+        }
+
+        /* Flexbox y Grids para imágenes y texto */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .img-placeholder {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 15px;
+            background-color: var(--celeste-pastel);
+        }
+
+        /* Resumen de Tipos de Acné */
+        .acne-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .acne-card {
+            background-color: var(--beige-suave);
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid var(--acento-verde);
+        }
+
+        .acne-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: #4A554A;
+        }
+
+        /* Listas de Causas y Consecuencias */
+        .lists-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .lists-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .list-box {
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        .list-box.bad {
+            background-color: #FDF2F2;
+        }
+
+        .list-box.consequences {
+            background-color: #FFFAF0;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-top: 15px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+        }
+
+        /* Sección Hombres */
+        .men-section {
+            background: linear-gradient(135deg, var(--beige-suave), var(--celeste-pastel));
+        }
+
+        /* Soluciones & Hábitos */
+        .soluciones-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .solucion-card {
+            background: var(--verde-pastel);
+            padding: 25px;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .solucion-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Banner de Estadísticas */
+        .stats-banner {
+            background-color: var(--celeste-pastel);
+            padding: 30px;
+            text-align: center;
+            border-radius: 15px;
+            font-style: italic;
+            font-size: 1.1rem;
+            margin: 40px 0;
+            border: 1px dashed var(--acento-verde);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background-color: var(--verde-pastel);
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Skin Harmony</div>
+        <div class="slogan">“Equilibrio, cuidado y bienestar.”</div>
+    </header>
+
+    <div class="container">
+
+        <section class="grid-2">
+            <div>
+                <h2>¿Qué es el acné?</h2>
+                <p>El acné es una enfermedad de la piel que ocurre cuando los poros se tapan con grasa (sebo), células muertas y bacterias. Esto provoca puntos negros, espinillas, granos inflamados y, en casos más graves, quistes o nódulos dolorosos.</p>
+                <br>
+                <p>Aparece principalmente en la cara, espalda, pecho y hombros, y es más común en la adolescencia por los cambios hormonales, aunque también puede afectar a adultos.</p>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80" alt="Chica aplicándose crema" class="img-placeholder">
+            </div>
+        </section>
+
+        <section>
+            <h2>Tipos de Acné y Características</h2>
+            <p>El acné se divide en varios grados según su gravedad, desde obstrucciones leves hasta inflamaciones profundas que requieren atención médica inmediata:</p>
+            
+            <div class="acne-grid">
+                <div class="acne-card">
+                    <h3>Comedogénico (Grado 1)</h3>
+                    <p>Puntos negros y blancos sin inflamación. Común en la adolescencia por exceso de sebo.</p>
+                </div>
+                <div class="acne-card">
+                    <h3>Pápulo-pustuloso (Grado 2)</h3>
+                    <p>Las típicas espinillas rojas con pus y dolorosas. Causadas por la bacteria <em>C. acnes</em>.</p>
+                </div>
+                <div class="acne-card">
+                    <h3>Nodular y Quístico (Grado 3)</h3>
+                    <p>Lesiones profundas, grandes, con o sin pus. Muy dolorosas y con alto riesgo de dejar cicatrices.</p>
+                </div>
+                <div class="acne-card">
+                    <h3>Severos (Conglobata / Fulminans)</h3>
+                    <p>Formas crónicas y agresivas con nódulos interconectados o síntomas generales como fiebre. Requieren urgencia médica.</p>
+                </div>
+                <div class="acne-card">
+                    <h3>Mecánico y Rosácea</h3>
+                    <p>Provocados por fricción física (ropa, cascos) o por sensibilidad y vasos sanguíneos dilatados.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid-2 men-section">
+            <div>
+                <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=600&q=80" alt="Hombre cuidando su piel" class="img-placeholder">
+            </div>
+            <div>
+                <h2>Skincare: También es cosa de hombres</h2>
+                <p>El cuidado de la cara no tiene género. La piel de los hombres suele ser un 20% más gruesa, genera más sebo y sufre el estrés diario del afeitado. Ellos también merecen un espacio de bienestar, libre de impurezas y dolor.</p>
+                <br>
+                <p>Rompamos el mito: limpiar e hidratar el rostro es un acto de salud y amor propio para todos por igual.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>El Impacto de un Mal Cuidado</h2>
+            <div class="lists-container">
+                <div class="list-box bad">
+                    <h3>Causas del mal cuidado:</h3>
+                    <ul>
+                        <li>No lavar el rostro correctamente o lavarlo en exceso.</li>
+                        <li>Explotarse los granos con las manos sucias.</li>
+                        <li>Dormir con maquillaje.</li>
+                        <li>Usar productos muy grasosos o inadecuados.</li>
+                        <li>No usar protector solar.</li>
+                        <li>Exceso de comidas ultraprocesadas o azúcar.</li>
+                        <li>Estrés, falta de sueño y remedios caseros agresivos (limón, alcohol).</li>
+                    </ul>
+                </div>
+                <div class="list-box consequences">
+                    <h3>Consecuencias directas:</h3>
+                    <ul>
+                        <li>Más granos, brotes e inflamación severa.</li>
+                        <li>Manchas oscuras (hiperpigmentación) o rojas.</li>
+                        <li>Cicatrices profundas y permanentes.</li>
+                        <li>Infecciones cutáneas y dolor constante.</li>
+                        <li>Piel sensible, reseca o dañada.</li>
+                        <li>Impacto en la baja autoestima e inseguridad.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="stats-banner">
+            <strong>¿Sabías qué?</strong> Casi el 85% de las personas entre 12 y 24 años padecen acné. La genética y el ambiente influyen, ¡no estás solo en este proceso!
+        </div>
+
+        <section>
+            <h2>Tu Ruta hacia el Equilibrio (Soluciones)</h2>
+            <p style="margin-bottom: 30px;">Adoptar hábitos saludables permite la regeneración celular, mejora la circulación gracias al ejercicio y oxigena la piel. Aquí tienes los pasos esenciales:</p>
+            
+            <div class="soluciones-grid">
+                <div class="solucion-card">
+                    <h4>1. Limpieza suave</h4>
+                    <p>Lava tu rostro 2 veces al día con agua tibia y limpiador sin jabón.</p>
+                </div>
+                <div class="solucion-card">
+                    <h4>2. Hidratación</h4>
+                    <p>Usa una crema ligera y adecuada para tu tipo de piel.</p>
+                </div>
+                <div class="solucion-card">
+                    <h4>3. Activos Inteligentes</h4>
+                    <p>Busca productos con ácido salicílico o peróxido de benzoilo.</p>
+                </div>
+                <div class="solucion-card">
+                    <h4>4. Cero Manipulación</h4>
+                    <p>Evita a toda costa reventar o apretar los granos.</p>
+                </div>
+                <div class="solucion-card">
+                    <h4>5. Maquillaje Libre</h4>
+                    <p>Fórmulas no grasas y retíralo siempre antes de dormir.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Skin Harmony. Equilibrio, cuidado y bienestar.</p>
+    </footer>
+
+</body>
+</html>
